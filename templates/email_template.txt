@@ -1,0 +1,16 @@
+Subject: Application for {job_title}
+
+Dear Recruiter,
+
+I hope you are doing well.
+
+I am interested in applying for the {job_title} position.
+
+I am currently pursuing B.Tech in CSE (AI & ML) and have experience with Python, Java, HTML, CSS, JavaScript, Machine Learning and NLP.
+
+Please find my resume attached.
+
+Thank you for your time and consideration.
+
+Regards,
+Kanny
